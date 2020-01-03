@@ -1,0 +1,1 @@
+The crate is a stackable storage block. Crates can be built up to a maximum of 5x5x5 block, with each crate holding more than an individual crate can, at the cost of random access.
