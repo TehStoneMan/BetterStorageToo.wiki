@@ -1,0 +1,1 @@
+Cardboard is a crafting material made by slicking pieces of paper together with slimeballs.
