@@ -1,0 +1,1 @@
+The cardboard box is an alternative to a shulker box, but it can only be moved a limited number of times before it breaks.
