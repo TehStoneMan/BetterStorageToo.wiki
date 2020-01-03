@@ -1,0 +1,1 @@
+Reinforced Chests and Lockers can hold more items than their normal variant, and can also have a lock applied in order to restrict access to only those with a matching key.
