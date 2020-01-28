@@ -1,0 +1,1 @@
+Stackable tank that stores liquids.
